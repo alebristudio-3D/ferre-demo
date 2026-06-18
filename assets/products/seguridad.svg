@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración original de equipo de seguridad">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#26313c"/><stop offset="1" stop-color="#10151b"/></linearGradient><linearGradient id="o" y2="1"><stop stop-color="#ffd06d"/><stop offset="1" stop-color="#df8500"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#b)"/><path d="M0 500 800 350v250H0z" fill="#171d24"/><circle cx="650" cy="135" r="145" fill="#f5a623" opacity=".08"/>
+  <g transform="translate(110 92)"><path d="M84 307c0-181 121-268 268-268s268 87 268 268z" fill="url(#o)"/><path d="M106 265h492l43 77H62z" fill="#d57b00"/><rect x="38" y="326" width="629" height="67" rx="30" fill="#ffc454"/><path d="M280 48h142l35 53H245z" fill="#232b33"/><path d="M352 89v179" stroke="#d67c00" stroke-width="18"/><path d="M170 360c28 94 94 142 182 142s154-48 182-142" fill="none" stroke="#aeb7bf" stroke-width="16" stroke-dasharray="18 13"/></g>
+</svg>

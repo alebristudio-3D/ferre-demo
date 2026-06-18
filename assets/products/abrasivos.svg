@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración original de abrasivos">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#26313c"/><stop offset="1" stop-color="#10151b"/></linearGradient><radialGradient id="d"><stop stop-color="#242b32" offset=".2"/><stop stop-color="#4b555e" offset=".21"/><stop stop-color="#171c22" offset=".72"/><stop stop-color="#343d46"/></radialGradient></defs>
+  <rect width="800" height="600" fill="url(#b)"/><path d="M0 515 800 330v270H0z" fill="#171d24"/><circle cx="650" cy="120" r="150" fill="#f5a623" opacity=".08"/>
+  <g transform="translate(85 55) rotate(-9 315 250)"><circle cx="315" cy="250" r="224" fill="url(#d)"/><circle cx="315" cy="250" r="75" fill="#aab3bb"/><circle cx="315" cy="250" r="39" fill="#212830"/><g stroke="#59636d" stroke-width="13"><path d="m315 43 18 134"/><path d="m522 250-134 18"/><path d="m315 457-18-134"/><path d="m108 250 134-18"/><path d="m169 104 82 107"/><path d="m461 104-107 82"/><path d="m461 396-82-107"/><path d="m169 396 107-82"/></g><circle cx="315" cy="250" r="224" fill="none" stroke="#f5a623" stroke-width="9" stroke-dasharray="26 17"/></g>
+  <path d="m600 360 19 39 43 6-31 30 8 43-39-20-38 20 7-43-31-30 43-6z" fill="#f5a623"/>
+</svg>

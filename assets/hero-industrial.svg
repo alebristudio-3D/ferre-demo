@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Composición ilustrada de herramientas industriales</title>
+  <desc id="desc">Banco de trabajo con taladro, casco, llaves, disco abrasivo y piezas metálicas.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#28313b"/><stop offset="1" stop-color="#10151b"/></linearGradient>
+    <linearGradient id="steel" x2="1"><stop stop-color="#c7d0d8"/><stop offset=".45" stop-color="#626e79"/><stop offset="1" stop-color="#e1e6ea"/></linearGradient>
+    <linearGradient id="orange" x2="0" y2="1"><stop stop-color="#ffc557"/><stop offset="1" stop-color="#db8100"/></linearGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0v52" fill="none" stroke="#fff" stroke-opacity=".05"/></pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="22" stdDeviation="18" flood-opacity=".4"/></filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)"/>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+  <circle cx="1030" cy="115" r="230" fill="#f5a623" opacity=".08"/>
+  <path fill="#0b0f14" d="M0 670h1200v230H0z"/>
+  <path fill="#303944" d="M0 660h1200v28H0z"/>
+  <g opacity=".55" fill="#12171d">
+    <circle cx="100" cy="112" r="12"/><circle cx="1100" cy="112" r="12"/><circle cx="100" cy="588" r="12"/><circle cx="1100" cy="588" r="12"/>
+  </g>
+  <g filter="url(#shadow)">
+    <g transform="translate(635 210) rotate(-8)">
+      <path fill="url(#orange)" d="M62 80h235c48 0 86 38 86 85v35H192l-44-38H62z"/>
+      <path fill="#e8900d" d="M297 80h30l42 35-8 19z"/>
+      <rect x="76" y="163" width="270" height="94" rx="24" fill="#222a33"/>
+      <path fill="#11161c" d="m177 243 106-3-19 224-44 38h-74l-22-41z"/>
+      <path fill="#f5a623" d="m155 254 79-3-24 165h-70z"/>
+      <rect x="356" y="150" width="180" height="58" rx="18" fill="url(#steel)"/>
+      <path fill="#6e7882" d="M530 163h96v32h-96z"/>
+      <path fill="#f5a623" d="M624 158h30v42h-30z"/>
+      <rect x="95" y="100" width="75" height="28" rx="14" fill="#11161c"/>
+      <circle cx="328" cy="173" r="18" fill="#f5a623"/>
+    </g>
+    <g transform="translate(155 315)">
+      <path fill="url(#orange)" d="M50 182c0-118 79-174 175-174s175 56 175 174z"/>
+      <path fill="#e58a06" d="M65 155h320l28 50H38z"/>
+      <rect x="20" y="190" width="410" height="45" rx="20" fill="#f8b539"/>
+      <path fill="#232b34" d="M181 14h88l22 34H159z"/>
+      <path d="M225 42v119" stroke="#d77d00" stroke-width="12"/>
+    </g>
+    <g transform="translate(145 655) rotate(-10)">
+      <path fill="url(#steel)" d="M0 29c58-31 124-26 163 18L405 9l7 42-242 38C145 140 80 158 24 133l80-38-15-49z"/>
+      <circle cx="388" cy="31" r="14" fill="#232a31"/>
+    </g>
+    <g transform="translate(640 610)">
+      <circle cx="112" cy="112" r="105" fill="#343d46"/>
+      <circle cx="112" cy="112" r="77" fill="#1b2128"/>
+      <circle cx="112" cy="112" r="27" fill="url(#steel)"/>
+      <g stroke="#59636d" stroke-width="8"><path d="m112 18 8 59"/><path d="m206 112-59 8"/><path d="m112 206-8-59"/><path d="m18 112 59-8"/></g>
+    </g>
+  </g>
+  <g transform="translate(930 555)" fill="url(#steel)">
+    <path d="m10 166 30-38 22-82 31 8-11 82 13 48z"/>
+    <path d="m106 182 4-58 26-87 30 10-16 85 4 56z"/>
+    <path d="m198 187-6-57 8-94 32 1 8 94 16 54z"/>
+  </g>
+  <path d="M55 75h390" stroke="#f5a623" stroke-width="5" opacity=".75"/>
+  <path d="M55 99h260" stroke="#fff" stroke-width="3" opacity=".28"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración original de herramientas manuales">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#26313c"/><stop offset="1" stop-color="#10151b"/></linearGradient><linearGradient id="s" x2="1"><stop stop-color="#e5eaee"/><stop offset=".5" stop-color="#68737d"/><stop offset="1" stop-color="#cbd2d8"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#b)"/><path d="M0 500 800 350v250H0z" fill="#171d24"/><circle cx="650" cy="130" r="140" fill="#f5a623" opacity=".08"/>
+  <g transform="translate(95 150) rotate(-18)"><path d="M15 88c83-47 173-39 228 21l330-59 12 58-329 60c-33 73-122 101-202 65l105-53-21-66z" fill="url(#s)"/><circle cx="554" cy="79" r="19" fill="#222a31"/></g>
+  <g transform="translate(220 260) rotate(24)"><path d="M30 28h370v68H30z" fill="#f5a623"/><path d="M390 12h95l65 50-65 50h-95z" fill="#8f9aa3"/><rect width="95" height="122" rx="15" fill="#353e47"/></g>
+</svg>

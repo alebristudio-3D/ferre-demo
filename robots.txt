@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sustituye example.com por el dominio real.
+Sitemap: https://example.com/sitemap.xml

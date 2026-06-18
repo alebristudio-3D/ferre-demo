@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración original de herramienta eléctrica">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#26313c"/><stop offset="1" stop-color="#10151b"/></linearGradient><linearGradient id="o" y2="1"><stop stop-color="#ffc75c"/><stop offset="1" stop-color="#de8300"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#b)"/><path d="M0 500 800 340v260H0z" fill="#171d24"/><circle cx="660" cy="110" r="150" fill="#f5a623" opacity=".08"/>
+  <g transform="translate(100 135) rotate(-5)"><path d="M62 76h330c72 0 126 47 126 110v38H274l-64-49H62z" fill="url(#o)"/><rect x="85" y="205" width="390" height="110" rx="30" fill="#252d35"/><path d="m214 296 145-4-31 221-49 38H182l-24-47z" fill="#151a20"/><path d="m190 307 95-2-26 158h-82z" fill="#f5a623"/><rect x="490" y="177" width="170" height="62" rx="16" fill="#aeb7bf"/><path d="M655 191h90v34h-90z" fill="#68737e"/><circle cx="440" cy="251" r="18" fill="#f5a623"/></g>
+</svg>

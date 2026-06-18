@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración original de fijaciones y consumibles">
+  <defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#26313c"/><stop offset="1" stop-color="#10151b"/></linearGradient><linearGradient id="s" x2="1"><stop stop-color="#edf1f4"/><stop offset=".45" stop-color="#68737d"/><stop offset="1" stop-color="#c9d0d6"/></linearGradient></defs>
+  <rect width="800" height="600" fill="url(#b)"/><path d="M0 500 800 350v250H0z" fill="#171d24"/><circle cx="650" cy="130" r="145" fill="#f5a623" opacity=".08"/>
+  <g transform="translate(130 80) rotate(-13 260 220)"><g fill="url(#s)"><path d="M110 20h100v90l-28 30v320h-44V140l-28-30z"/><path d="M280 20h100v90l-28 30v320h-44V140l-28-30z"/><path d="M450 20h100v90l-28 30v320h-44V140l-28-30z"/></g><g fill="#20272e"><path d="M128 48h64v24h-64z"/><path d="M298 48h64v24h-64z"/><path d="M468 48h64v24h-64z"/></g><g stroke="#f5a623" stroke-width="8"><path d="m138 176 44 38-44 38 44 38-44 38 44 38-44 38"/><path d="m308 176 44 38-44 38 44 38-44 38 44 38-44 38"/><path d="m478 176 44 38-44 38 44 38-44 38 44 38-44 38"/></g></g>
+</svg>

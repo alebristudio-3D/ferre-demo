@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 64" role="img" aria-labelledby="title">
+  <title id="title">Ferretería Industrial</title>
+  <path fill="#f5a623" d="M7 12 18 4h31l11 8v40l-11 8H18L7 52z"/>
+  <path fill="#10141a" d="M20 17h27v8H29v7h16v8H29v12h-9z"/>
+  <path fill="#f7f8fa" d="M76 14h63v10H88v9h45v10H88v17H76zm76 0h12v46h-12zm27 0h13l24 27V14h12v46h-12l-25-27v27h-12zm63 0h15l18 46h-13l-3-9h-19l-3 9h-13zm1 27h13l-6-17z"/>
+</svg>
